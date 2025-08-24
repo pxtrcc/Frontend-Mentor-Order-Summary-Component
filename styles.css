@@ -1,0 +1,185 @@
+:root {
+    --pastel-blue: hsl(225, 100%, 94%);
+    --royal-blue: hsl(245, 75%, 52%);
+    --blue-white: hsl(225, 100%, 98%);
+    --gray: hsl(224, 23%, 55%);
+    --blue-gray: hsl(223, 47%, 23%);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(./images/pattern-background-desktop.svg), var(--pastel-blue);
+    background-repeat: no-repeat;
+    background-size: contain;
+    min-height: 100vh;
+    font-family: 'Red Hat Display', serif;
+    font-size: 16px;
+}
+
+.container {
+    background-color: var(--blue-white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 400px;
+    width: 90%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.header-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 20px 20px 0 0;
+}
+
+.text-body {
+    font-family: 'Red Hat Display', serif;
+    text-align: center;
+    padding: 2em;
+}
+
+.text-body h1 {
+    font-weight: 900;
+    padding-bottom: 1em;
+}
+
+.text-body p {
+    color: var(--gray);
+    font-weight: 500;
+}
+
+.plan-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: hsla(224, 23%, 55%, 0.1);
+    width: 300px;
+    border-radius: 10px;
+    padding: 1em;
+}
+
+.plan-left {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
+
+.plan-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.plan-details h4 {
+    font-weight: 900;
+}
+
+.plan-details p {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.plan-right a {
+    color: var(--royal-blue);
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+a:hover {
+    text-decoration: none;
+    opacity: 0.8;
+}
+
+.button {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1em;
+    margin: 1.5em;
+}
+
+.btn {
+    width: 300px;
+    height: 45px;
+    border-radius: 10px;
+    font-family: 'Red Hat Display', serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.proceed {
+    background: var(--royal-blue);
+    border: none;
+    color: var(--blue-white);
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+
+.cancel {
+    background: var(--blue-white);
+    color: var(--gray);
+    border: none;
+}
+
+.proceed:hover {
+    opacity: 0.8;
+    
+}
+
+.cancel:hover {
+    color: var(--blue-gray);
+}
+
+@media (max-width: 375px) {
+    .container {
+        width: 100%;
+        margin: 0 auto;
+        font-size: 13px;
+        max-width: 375px;
+    }
+
+    .header-image img {
+        width: 100%;
+        border-radius: 20px 20px 0 0;
+    }
+
+    .button {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1em;
+        width: 100%;
+    }
+
+    .btn {
+        width: 90%;
+        max-width: 320px;
+    }
+
+    .plan-box {
+        width: 90%;
+    }
+
+    body {
+        background: url(./images/pattern-background-mobile.svg), var(--pastel-blue);
+        background-repeat: no-repeat;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        min-height: 100vh;
+        padding: 1em;
+    }
+}
